@@ -1,1 +1,1 @@
-window.CSMF_LATEST={"version": "0.30.25", "deskVer": "0.30.25", "apkVer": "0.30.18", "notes": "DSP 预设 .acme 导入增强：自动识别 4/6/8 通道与不同机型结构，高通低通关掉不再丢通道；手机版最新仍为 0.30.18", "date": "2026-12-11"};
+window.CSMF_LATEST={"version": "0.30.26", "deskVer": "0.30.26", "apkVer": "0.30.18", "notes": "DSP 预设 .acme 再增强：新增埃曼德高 DEGO（A6812 格式 DE-1280 等）支持，可识别 12 通道 31 段图示 EQ、2 段参数 EQ 与每通道延时；手机版最新仍为 0.30.18", "date": "2026-12-11"};
