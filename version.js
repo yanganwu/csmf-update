@@ -1,1 +1,1 @@
-window.CSMF_LATEST={"version": "0.30.24", "deskVer": "0.30.42", "apkVer": "0.30.24", "hi": [], "hiDesk": [], "hiApk": [], "notes": "", "date": "2026-12-12"};
+window.CSMF_LATEST={"version": "0.30.25", "deskVer": "0.30.43", "apkVer": "0.30.25", "hi": [], "hiDesk": [], "hiApk": [], "notes": "", "date": "2026-12-13"};
